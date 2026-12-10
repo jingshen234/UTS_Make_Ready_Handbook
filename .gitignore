@@ -1,0 +1,4 @@
+# the readable handbook and maps NEVER go to GitHub - only the encrypted build does
+src/
+*.pdf
+__pycache__/
